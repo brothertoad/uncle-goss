@@ -1,0 +1,36 @@
+---
+kit: HB80360
+---
+{% extends "layouts/build.html.j2" %}
+{% block buildblock %}
+{% import "layouts/macros.html.j2" as m %}
+{% import "layouts/filters.html.j2" as f %}
+
+<p>
+  I picked this kit up at a swap meet.  I like the British camouflage on US naval aircraft more than I like the US schemes.
+  Plus, one of my goals for this year was to complete a Hobby Boss kit.  I've only completed one before, that being
+  {{f.linkTo('a Bearcat','../../2020/0703/')}}, although I've tried several that ended up FUBAR.  Although this one didn't
+  turn out perfect, I was pleased that I was able to complete it.
+</p>
+<p>
+	Hobby Boss kits, like a lot of modern kits, are very intricate.  I had to test fit and sand more than I usually do.  I was
+  also able to leave out some parts that are not visible on the completed kit.  Also, based on a web search, it is unlikely
+  this subject would have carried bombs or rockets (both of which are included in the kit), so I left them off.  You can build
+  this kit with either extended wings (as I did) or folded wings.
+</p>
+<p>
+  There are two subjects offered, one Royal Navy and one New Zealand.  Interestingly, the Royal Navy subject is shown on the box art
+  without invasion stripes.  I have a Hasegawa kit of the Royal Navy subject, so I went with the NZ subject.  Plus, I didn't have to
+  paint the invasion stripes!  The bottom was painted Tamiya {{f.txf('21')}} Sky and the top was {{f.txf('24')}} Dark Grey and
+  {{f.txf('13')}} JA Green.  The grey is perhaps a bit darker than it should be.  From a purely visual point, I would have preferred
+  more contrast between the colors on the top.
+</p>
+<p>
+  I had a mask left over from the Eduard kit that I had botched, but I decided to save that for a build that turned out better than
+  this one.  So I mask the canopy by hand, in steps.  I first masked and painted the vertical segments, then, after that was dry, did
+  the horizontal segments.  The Center section took two iterations; the windscreen took three.  The decals went on well.
+</p>
+{{ m.buildPhotoLink(path, 1) }}
+{{ m.buildPhotoLink(path, 2) }}
+{{ m.buildPhotoLink(path, 3) }}
+{% endblock %}

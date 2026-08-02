@@ -24,6 +24,14 @@ HAS52104:
     boxart: '48/Hasegawa/SP304-800.jpg'
     scalematesId: 'hasegawa-52104-p-40e-warhawk-prisoner-war--241427'
 
+HAS52105:
+    brand: Hasegawa
+    number: '52105/SP305'
+    name: "Mitsubishi J2M3 Raiden (Jack) Type 21 'Prisoner of War'"
+    scale: '1/48'
+    boxart: '48/Hasegawa/SP305-800.jpg'
+    scalematesId: 'hasegawa-52105-mitsubishi-j2m3-raiden-jack-type-21-prisoner-war--163990'
+
 HAS52207:
     brand: Hasegawa
     number: '52207/SP407'
@@ -31,6 +39,14 @@ HAS52207:
     scale: '1/48'
     boxart: '48/Hasegawa/52207-800.jpg'
     scalematesId: 'hasegawa-sp407-magnificent-kotobuki-a6m3-zero-fighter-type-32-naomi--1212380'
+
+HAS52210:
+    brand: Hasegawa
+    number: '52210/SP410'
+    name: '[The Magnificent Kotobuki] Ki43-I Hayabusa (Oscar) Zara'
+    scale: '1/48'
+    boxart: '48/Hasegawa/52210-800.jpg'
+    scalematesId: 'hasegawa-52210-magnificent-kotobuki-ki43-i-hayabusa-oscar-zara--1226832'
 
 HAS64721:
     brand: Hasegawa
