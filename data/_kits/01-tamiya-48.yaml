@@ -208,6 +208,14 @@ TAM61081:
     boxart: '48/Tamiya/61081-800.jpg'
     scalematesId: 'tamiya-61081-focke-wulf-fw-190d-9--114328'
 
+TAM61083:
+    brand: Tamiya
+    number: '61083'
+    name: 'Gloster Meteor F.3'
+    scale: '1/48'
+    boxart: '48/Tamiya/61083-800.jpg'
+    scalematesId: 'tamiya-61083-gloster-meteor-f3--122074'
+
 TAM61086:
     brand: Tamiya
     number: '61086'
