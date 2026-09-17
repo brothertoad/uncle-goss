@@ -1,5 +1,13 @@
 ### == Arii 1/48 kits
 
+ARIIA322:
+    brand: Arii
+    number: 'A322'
+    name: 'Nakajima Ki-43 Hayabusa "Oscar" Model 2b'
+    scale: '1/48'
+    boxart: '48/Arii/Ki-43-800.jpg'
+    scalematesId: 'arii-a322-600-nakajima-ki-43-hayabusa-oscar-model-2b--114572'
+
 ARIIA325:
     brand: Arii
     number: 'A325'

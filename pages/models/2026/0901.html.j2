@@ -1,0 +1,43 @@
+---
+kit: TAM61039
+---
+{% extends "layouts/build.html.j2" %}
+{% block buildblock %}
+{% import "layouts/macros.html.j2" as m %}
+{% import "layouts/filters.html.j2" as f %}
+
+<p>
+  Looking at my build page, I see that this is the third time I've built this kit.  I have a Cutting Edge conversion set
+  to make this kit into an A-5, A-6, A-7 or A-8, and had planned to use it on this kit, but I chickened out and built it
+  OOTB.  (I'm assuming the Cutting Edge set was released before Tamiya put out the A-8 kit.)
+</p>
+<p>
+	Having built several Tamiya 190's, there were no issues in assembly.  I have read that the Tamiya 190's suffer from too-small
+  wheels, so I used a set from Hasegawa's {{f.nowrap('Fw 190A-3')}}.  I've FUBARed two of the Hasegawa kits, and they have both
+  sets of wheels in them.
+</p>
+<p>
+  Priming was done with a mix of regular Tamiya paint,
+  {{f.txf('19')}} Sky Grey and {{f.txf('2')}} Flat White, mixed {{f.nowrap('1:1')}}.  I wanted to try Tamiya paint thinned with
+  automotive lacquer thinner - it did not go very well, as it was very rough.  I decided to do a subject from Aeromaster
+  {{f.nowrap('48-221')}} Hungarian Air Force Part 2.  I thought the yellow on the rear section was quite striking.  I used
+  AMMO Gold Yellow {{f.rlm('04')}}, sprayed right from the bottle.  The bottom was my mix of {{f.rlm('76')}}, namely
+  {{f.txf('23')}} Light Blue and {{f.txf('2')}} Flat White, mixed {{f.nowrap('1:1')}}.  The top was {{f.txf('54')}} Dark Sea
+  Grey to represent {{f.rlm('75')}} and {{f.txf('61')}} Dark Green to represent {{f.rlm('82')}}.  All the Tamiya paints were
+  thinned with 99&pernt; isopropyl alcohol, which was something else I wanted to try.  That worked much better than the automotive
+  lacquer thinner.
+</p>
+<p>
+  I did not even try to apply the spiral on the spinner, as I always mess those up.
+</p>
+<p>
+  I made a mask for the canopy using my Silhouette Portrait vinyl cutter.  I did break the SVG file into the
+  {{f.linkToMask('windscreen','48-Tamiya-Fw-190-windscreen.svg')}}
+  and the two main canopies,
+  {{f.linkToMask('flat','48-Tamiya-Fw-190-flat.svg')}} and
+  {{f.linkToMask('blown','48-Tamiya-Fw-190-blown.svg')}} - click on the links to view or download the SVG files.
+</p>
+{{ m.buildPhotoLink(path, 1) }}
+{{ m.buildPhotoLink(path, 2) }}
+{{ m.buildPhotoLink(path, 3) }}
+{% endblock %}
