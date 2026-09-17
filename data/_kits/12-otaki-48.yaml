@@ -9,13 +9,12 @@ OT204:
     boxart: '48/Arii/A6M5-800.jpg'
     scalematesId: 'otaki-ot2-4-300-type-zero-carrier-fighter-a6m5-zeke--1092040'
 
-# Note that the boxart for this kit is actually an image of the Arii boxing of the same plastic.
 OT205:
     brand: Otaki
     number: '5'
     name: 'Nakajima Ki-43 Hayabusa "Oscar"'
     scale: '1/48'
-    boxart: '48/Arii/Ki-43-800.jpg'
+    boxart: '48/Otaki/Ki-43-800.jpg'
     scalematesId: 'otaki-ot2-5-600-nakajima-ki-43-hayabusa-oscar--1092115'
 
 OT214:
