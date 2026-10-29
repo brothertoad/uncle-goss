@@ -19,16 +19,16 @@
   {% endif %}
   {{ contents | safe }}
   {% block buildblock %}{% endblock %}
-  <div class="row-parent">
-    <div class="tl column-25">
+  <div class="columns">
+    <div class="column has-text-left">
       {% if previousUrl %}
         {{f.linkTo('Previous',previousUrl)}}
       {% endif %}
     </div>
-    <div class="tc column-50">
+    <div class="column has-text-centered">
       Build completed {{ completionDate }}.
     </div>
-    <div class="tr column-25">
+    <div class="column has-text-right">
       {% if nextUrl %}
         {{f.linkTo('Next',nextUrl)}}
       {% endif %}
