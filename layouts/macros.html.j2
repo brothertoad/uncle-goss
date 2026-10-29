@@ -2,7 +2,7 @@
 {% macro buildPhotoLink(path, number) %}
   {% set imagePath = (path|slice("7:16")) ~ "-" ~ number ~ "-1000.jpg" %}
   {% set url = cloudfront.prefix ~ "/images/builds/" ~ imagePath %}
-  <p>
-    <img src="{{url}}" class="build-photo">
-  </p>
+  <div class="block has-text-centered">
+    <img src="{{url}}">
+  </div>
 {% endmacro %}
