@@ -22,30 +22,34 @@ banner: The Builds
   that either I don't have photos of (and have tossed the kits), or simply are too
   horrendous to include.
 </div>
-<table class="table">
-  <thead>
-    <th>Date</th>
-    <th>Manufacturer</th>
-    <th>Scale</th>
-    <th>Description</th>
-    <th>Kit Number</th>
-  </thead>
-  <tbody>
-    {% for b in builds %}
-    <tr>
-      <td>{{ b.date }}</td>
-      <td>{{ b.brand }}</td>
-      <td>{{ b.scale }}</td>
-      {% if b.url %}
-      <td>{{f.linkTo(b.name,b.url)}}</td>
-      {% else %}
-      <td>{{ b.name | safe }}</td>
-      {% endif %}
-      <td>{{ b.number }}</td>
-    </tr>
-    {% endfor %}
-  </tbody>
-</table>
+<div class="columns is-mobile is-centered">
+  <div class="column">
+    <table class="table mx-auto">
+      <thead>
+        <th>Date</th>
+        <th>Manufacturer</th>
+        <th>Scale</th>
+        <th>Description</th>
+        <th>Kit Number</th>
+      </thead>
+      <tbody>
+        {% for b in builds %}
+        <tr>
+          <td>{{ b.date }}</td>
+          <td>{{ b.brand }}</td>
+          <td>{{ b.scale }}</td>
+          {% if b.url %}
+          <td>{{f.linkTo(b.name,b.url)}}</td>
+          {% else %}
+          <td>{{ b.name | safe }}</td>
+          {% endif %}
+          <td>{{ b.number }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
 <div class="block">
   Build count: {{ builds|length }}
 </div>
