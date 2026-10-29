@@ -20,10 +20,12 @@
   </head>
   <body class="has-background-primary">
     <div class="section">
-      {% block content %}{% endblock %}
-      <p class="tc">
+      <div class="container">
+        {% block content %}{% endblock %}
+      </div>
+      <div class="container">
         Page last updated {{ modTime }}.
-      </p>
+      </div>
     </div>
   </body>
 </html>
