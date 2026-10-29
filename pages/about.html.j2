@@ -5,10 +5,10 @@ title: About Uncle Uncool
 {% block content %}
 {% import "layouts/filters.html.j2" as f %}
 {{ super() }}
-<h3>
+<h3 class="title is-3">
   The domain
 </h3>
-<p>
+<p class="block">
   I am a member of {{f.linkTo('ARC',"http://www.arcair.com/")}},
   where my user name is zeus60.
   There was another member whose user name was Uncle Uncool. I was so impressed
@@ -17,10 +17,10 @@ title: About Uncle Uncool
   to let me use the name. Since I am an uncle, and not a dad, and am very uncool,
   I thought it fitting.
 </p>
-<h3>
+<h3 class="title is-3">
   The web site
 </h3>
-<p>
+<p class="block">
   This is a static web site, created with {{f.linkTo('goss',"https://github.com/brothertoad/goss")}},
   a static site generation I wrote using {{f.linkTo('golang',"https://go.dev/")}}.
   The source code for this site is available on
@@ -30,19 +30,19 @@ title: About Uncle Uncool
   the images are hosted on
   {{f.linkTo('Amazon S3','https://aws.amazon.com/s3/')}},
   and the email is handled by
-  {{f.linkTo('Zoho Mail','https://www.zoho.com/mail/')}}.
+  {{f.linkTo('Namecheap Private Email','https://www.namecheap.com/hosting/email/')}}.
   Goss uses {{f.linkTo('gonja',"https://github.com/noirbizarre/gonja")}} templates.
-  Gonja is an implementation of the
-  {{f.linkTo('jinja2',"https://jinja.palletsprojects.com/en/3.1.x/")}} template engine,
-  written in golang.
+  Gonja is a golang implementation of the
+  {{f.linkTo('jinja2',"https://jinja.palletsprojects.com/en/3.1.x/")}} template engine.
   The stylesheets are written in {{f.linkTo('Sass','https://sass-lang.com/')}}.
 </p>
-<p>
+<p class="block">
   This site was originally created using
   {{f.linkTo('Middleman','https://middlemanapp.com/')}}.  It was migrated
   to {{f.linkTo("Metalsmith","https://metalsmith.io/")}}
   in June 2020 and then migrated to goss in June 2023.
-<p>
+</p>
+<p class="block">
   You can contact me at uncleATuncleuncoolDOTnet.
 </p>
 {% endblock %}
