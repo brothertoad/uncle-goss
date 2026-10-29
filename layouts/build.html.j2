@@ -8,14 +8,14 @@
     <h1 class="title is-3">{{ title  | safe }}</h1>
   </div>
   {% if scalematesUrl %}
-  <div class="has-text-centered">
+  <div class="block has-text-centered">
     {{f.linkTo('scalemates.com link',scalematesUrl)}}
   </div>
   {% endif %}
   {% if boxartUrl %}
-  <p>
+  <div class="block">
     <img class="boxart" src="{{ boxartUrl }}" alt="boxart">
-  </p>
+  </div>
   {% endif %}
   {{ contents | safe }}
   {% block buildblock %}{% endblock %}
