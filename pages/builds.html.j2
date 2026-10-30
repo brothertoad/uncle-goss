@@ -6,22 +6,22 @@ banner: The Builds
 {% block content %}
 {% import "layouts/filters.html.j2" as f %}
 {{ super() }}
-<div class="block">
+<p>
   Here is a list of my completions. Note that I do say 'completions',
   as for each one I've completed, several have ended up as FUBAR, although
   my batting average is improving.
-</div>
-<div class="block">
+</p>
+<p>
   The vast majority are WWII aircraft, which is my main focus. I've done a
   few armor subjects as well. I have a large stash, which includes not only
   aircraft and armor, but cars, motorcycles, animals and figures (both styrene
   and resin) as well. The only thing I don't have yet is a ship.
-</div>
-<div class="block">
+</p>
+<p>
   Note that a few of the entries in the table don't have links.  These are builds
   that either I don't have photos of (and have tossed the kits), or simply are too
   horrendous to include.
-</div>
+</p>
 <div class="columns is-mobile is-centered">
   <div class="column table-container">
     <table class="table mx-auto">
@@ -50,7 +50,7 @@ banner: The Builds
     </table>
   </div>
 </div>
-<div class="block">
+<p>
   Build count: {{ builds|length }}
-</div>
+</p>
 {% endblock %}
