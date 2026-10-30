@@ -7,14 +7,13 @@ banner: Uncle Uncool
 {% import "layouts/filters.html.j2" as f %}
 {{ super() }}
 <div class="title is-3">The uncoolest guy on the planet...</div>
-
-<div class="block">
+<p>
   I'm Uncle Uncool.  Welcome to my web site!  It is primarily devoted to my
   plastic models, but I may add other uncool stuff at some point.
   I built models as a boy, and took up the hobby again
   in April of 2006.
-</div>
-<div class="block">
+</p>
+<p>
   If you've visited other plastic model sites on the web, you've
   probably seen some fantastic work.  I know I have.  Sorry to say, you won't
   see anything like that here.  Although I'm a very enthusiastic
@@ -24,13 +23,13 @@ banner: Uncle Uncool
   any more research into a subject than reading the kit instructions,
   and I still haven't tried to weather any of my airplanes (although I
   have attempted to weather some of my armor builds).
-</div>
-<div class="block">
+</p>
+<p>
   You can peruse my completions on my {{f.linkTo('builds page','builds/')}}.
-</div>
-<div class="block">
-  Here are some photos of my work area.
-</div>
+</p>
+<p>
+  Here are a couple of photos of my work area.
+</p>
 {% set target1 = cloudfront.prefix ~ "/images/workbench/2021-01-12/01-1000.jpg" %}
 {% set target2 = cloudfront.prefix ~ "/images/workbench/2021-01-12/02-1000.jpg" %}
 <div class="block has-text-centered">
