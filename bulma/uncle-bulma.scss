@@ -24,6 +24,10 @@ $bg: lightblue;
   $table-cell-border-color: $fg
 );
 
+p {
+  margin-bottom: 1em;
+}
+
 .fitcontentwidth {
   width: fit-content;
 }
