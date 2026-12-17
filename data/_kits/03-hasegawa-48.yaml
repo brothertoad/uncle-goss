@@ -194,6 +194,14 @@ HAS09109:
     boxart: '48/Hasegawa/09109-800.jpg'
     scalematesId: 'hasegawa-09109-messerschmitt-bf109e-4-7-emil-4-7--206875'
 
+HAS09110:
+    brand: Hasegawa
+    number: '09110/Jt10'
+    name: "Messerschmitt Bf 109E-4/7 Trop"
+    scale: '1/48'
+    boxart: '48/Hasegawa/09110-800.jpg'
+    scalematesId: 'hasegawa-09110-messerschmitt-bf109e-4-7-trop--141932'
+
 HAS09111:
     brand: Hasegawa
     number: '09111/Jt11'

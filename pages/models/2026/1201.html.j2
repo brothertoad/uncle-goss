@@ -1,0 +1,31 @@
+---
+kit: HAS09110
+---
+{% extends "layouts/build.html.j2" %}
+{% block buildblock %}
+{% import "layouts/macros.html.j2" as m %}
+{% import "layouts/filters.html.j2" as f %}
+
+<p>
+  Hmmm - this is my first completion of the quarter.  Guess I won't finish nine builds as I was hoping.  I started
+  this in October, but lost my mojo from about mid-October to a week or so ago, so this took much longer than I
+  had planned.
+</p>
+<p>
+	In addition to completing nine builds, another explicit goal for the quarter was to build a Hasegawa Emil.  I have
+  built Emils in the past, but the last few I've tried ended up FUBAR.  This one turned out okay.  I've been trying
+  different things to improve my airbrushing, as even after twenty years many of my airbrush jobs end up like sandpaper.
+  Two of the three colors were Tamiya, and I took the radical approach of using Tamiya {{ f.nowrap('X-20A') }} thinner
+  to thin them.  I haven't done this in a while, but was very pleased with the results.  I used my mix - {{f.txf('23')}}
+  Light Blue and {{f.txf('2')}} Flat White in equal parts - for the {{ f.rlm('76') }} on the bottom and {{ f.txf('22') }}
+  RLM Grey for the {{ f.rlm('02') }}.  The {{ f.rlm('71') }} was AMMO.
+</p>
+<p>
+  The decals were from the kit.  This was a kit I bought used, and the decals were in good shape but quite old.  I had to
+  let them sit in warm water for about 90 seconds (I actually used a cooking timer).  I used the Eduard EX020 mask, which
+  fit pretty well.
+</p>
+{{ m.buildPhotoLink(path, 1) }}
+{{ m.buildPhotoLink(path, 2) }}
+{{ m.buildPhotoLink(path, 3) }}
+{% endblock %}
