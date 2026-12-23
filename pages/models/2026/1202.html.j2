@@ -1,0 +1,36 @@
+---
+kit: HAS52145
+---
+{% extends "layouts/build.html.j2" %}
+{% block buildblock %}
+{% import "layouts/macros.html.j2" as m %}
+{% import "layouts/filters.html.j2" as f %}
+
+<p>
+  Like my {{f.linkTo('previous build','../1201/')}}, this one sat on the bench for a couple of months when my mojo
+  went away.  I was able to finish it by the end of the year, although it did not turn out as well as I had hoped.
+  Finishing a car was another of my goals for the quarter, so I at least met that.  This is only my second car.
+</p>
+<p>
+	It went together quite well, as Hasegawa kits generally do  The front axle assembly was a little tricky, but that was the only
+  section I really had trouble with.  I tried to match the colors mention in the instructions and shown on the box art.  I
+  primed with generic Gray Primer from a spray can, but I did not note what brand I used.  The top is
+  AMMO {{f.nowrap('R-0040')}} Cream and {{f.nowrap('R-0010')}} Reefer Orange.  Both of these colors are from the Railway Line.
+  I tried thinning with Quick Shine, but the paint still came out quite rough, especially the orange.
+</p>
+<p>
+  There are a <span class="is-italic">lot</span> of decals on this kit.  Because (1) the paint turned out so rough, (2) I don't
+  like applying decals,
+  especially large ones and (3) I'm a guy, I decided to skip most of them.  As a matter of fact, the only decals I applied
+  were the license plates.  I used Mr. Mark Setter and Mr. Mark Softener to apply them.  There is a decal for the logo on the
+  front of the van, and I thought about using it, but decided to paint it instead.  It didn't turn out great.
+</p>
+<p>
+  I actually have five other boxing of this kit from the Egg Girls series, and two generic boxings.  I intend to use the decals
+  on the Steampunk and Halloween boxings, but the other three will just be finished like this one -
+  <span class="is-italic">sans</span> decals.
+</p>
+{{ m.buildPhotoLink(path, 1) }}
+{{ m.buildPhotoLink(path, 2) }}
+{{ m.buildPhotoLink(path, 3) }}
+{% endblock %}

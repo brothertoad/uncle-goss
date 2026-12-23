@@ -7,3 +7,11 @@ MONO7914:
     scale: '1/24'
     boxart: 'None'
     scalematesId: 'monogram-7914-trantula--1240560'
+
+HAS52145:
+    brand: Hasegawa
+    number: '52145/SP345'
+    name: 'Volkswagen Type 2 Delivery Van "Egg Girls Summer Paint 2016"'
+    scale: '1/24'
+    boxart: 'cars/Hasegawa-52145-800.jpg'
+    scalematesId: 'hasegawa-52145-volkswagen-type-2-delivery-van--1011798'
